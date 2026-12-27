@@ -1,4 +1,4 @@
-# ComfryUI_CNdowlandfaster
+# ComfyUI_CNDownloadFaster
 
 ComfyUI 国内网络环境一键安装与配置脚本，**纯 Python 标准库**，无需预先安装任何第三方包。
 
