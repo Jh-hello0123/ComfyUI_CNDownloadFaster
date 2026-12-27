@@ -43,6 +43,11 @@ python comfyui_cn_setup.py launch
 
 脚本同目录的 `config.json` 保存全部配置项（首次向导自动生成）。也可用 `--config` 指定独立配置文件、`--set KEY=VALUE` 临时覆盖、`--no-save` 只本次生效。
 
+## 杂
+
+本来想叫"真寻下载器"的，但怕大家以为下的是绪山真寻而不是 ComfyUI，所以算了（ber）
+致敬"真寻太可爱了，它应该用更好的模型！"的测试节点
+
 ## License
 
 MIT
