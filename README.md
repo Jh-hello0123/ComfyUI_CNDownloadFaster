@@ -45,7 +45,7 @@ python comfyui_cn_setup.py launch
 
 ## 杂
 
-本来想叫"真寻下载器"的，但怕大家以为下的是绪山真寻而不是 ComfyUI，所以算了（ber）
+本来想叫"真寻下载器"的，但怕大家以为下的是绪山真寻而不是 ComfyUI，所以算了（ber）<br>
 致敬"真寻太可爱了，它应该用更好的模型！"的测试节点
 
 ## License
